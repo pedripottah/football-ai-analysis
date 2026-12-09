@@ -35,7 +35,7 @@ class Tracker:
         detections = self.detect_frames(frames)
 
         tracks = {
-            "players": [],
+            "players": [], #[ {1: {"bbox": [x1,y1,x2,y2]}, 2: {"bbox": ...}},  ... ]
             "referees": [],
             "ball": []
         }
