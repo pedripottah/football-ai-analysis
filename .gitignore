@@ -1,11 +1,9 @@
-cat << 'EOF' > .gitignore
 .env
 .venv/
 __pycache__/
 *.pt
-*.mp4
 *.avi
+output_videos/
 runs/
 dataset/
-input_videos/
-EOFstubs/
+stubs/
